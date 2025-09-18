@@ -1,8 +1,8 @@
 # Aucira Wiki
 
-## 소개
+## About
 - [Home](Home)
 
-## 문서
-- [Backend Wiki](Backend-Wiki)
-- [Infra Wiki](Cloud-Wiki)
+## Wiki
+- [Backend](Backend-Wiki)
+- [Infra](Cloud-Wiki)
