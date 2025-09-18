@@ -5,4 +5,4 @@
 
 ## Document
 - [Backend Wiki](Backend-Wiki)
-- [Infra Wiki](Cloud-Wiki)
+- [Infra Wiki](Infra-Wiki)
