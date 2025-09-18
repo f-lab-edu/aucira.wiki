@@ -1,6 +1,6 @@
-# Aucira Wiki
+# Aucira 위키
 
-## 프로젝트 소개
+## 소개
 - [홈](Home)
 
 ## 문서
