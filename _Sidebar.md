@@ -3,6 +3,6 @@
 ## About
 - [Home](Home)
 
-## Wiki
-- [Backend](Backend-Wiki)
-- [Infra](Cloud-Wiki)
+## Document
+- [Backend Wiki](Backend-Wiki)
+- [Infra Wiki](Cloud-Wiki)
